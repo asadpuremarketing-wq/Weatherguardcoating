@@ -2,8 +2,8 @@ import { Helmet } from 'react-helmet-async';
 
 const BUSINESS = {
   name: 'Weather Guard Coating',
-  phone: '+12264481189',
-  phoneDisplay: '(226) 448-1189',
+  phone: '+18443201928',
+  phoneDisplay: '(844) 320-1928',
   email: 'WeatherGuardcoating@gmail.com',
   address: {
     street: '611 Wonderland Rd N unit 225',

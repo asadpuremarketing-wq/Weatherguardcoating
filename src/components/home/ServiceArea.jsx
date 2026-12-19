@@ -48,7 +48,7 @@ export default function ServiceArea() {
             </div>
 
             <p className="text-gray-500 text-sm">
-              Don't see your city? <a href="tel:+12264481189" className="text-gold-ink font-semibold hover:underline">Call (226) 448-1189</a>, we likely serve your area.
+              Don't see your city? <a href="tel:+18443201928" className="text-gold-ink font-semibold hover:underline">Call (844) 320-1928</a>, we likely serve your area.
             </p>
           </motion.div>
 

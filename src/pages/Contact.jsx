@@ -5,8 +5,8 @@ import LeadForm from '../components/common/LeadForm';
 import BreadcrumbSchema from '../components/seo/BreadcrumbSchema';
 
 const BASE_URL = 'https://weatherguardcoating.ca';
-const PHONE = '(226) 448-1189';
-const PHONE_HREF = 'tel:+12264481189';
+const PHONE = '(844) 320-1928';
+const PHONE_HREF = 'tel:+18443201928';
 const EMAIL = 'WeatherGuardcoating@gmail.com';
 
 export default function Contact() {
@@ -21,7 +21,7 @@ export default function Contact() {
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={`${BASE_URL}/contact`} />
         <meta property="og:title" content="Contact Weather Guard Coating | London Ontario Painting Contractor" />
-        <meta property="og:description" content="Get a free estimate from London Ontario's trusted painting contractor. Call (226) 448-1189. 24 hour response guaranteed." />
+        <meta property="og:description" content="Get a free estimate from London Ontario's trusted painting contractor. Call (844) 320-1928. 24 hour response guaranteed." />
         <meta property="og:url" content={`${BASE_URL}/contact`} />
         <meta property="og:type" content="website" />
       </Helmet>

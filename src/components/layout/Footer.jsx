@@ -2,8 +2,8 @@ import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 import { gtagReportCallConversion } from '../../lib/gtag';
 
-const PHONE = '(226) 448-1189';
-const PHONE_HREF = 'tel:+12264481189';
+const PHONE = '(844) 320-1928';
+const PHONE_HREF = 'tel:+18443201928';
 const EMAIL = 'WeatherGuardcoating@gmail.com';
 const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=61574512059845';
 const INSTAGRAM_URL = 'https://www.instagram.com/weatherguardcoating/';

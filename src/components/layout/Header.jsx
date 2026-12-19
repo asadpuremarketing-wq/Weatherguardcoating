@@ -4,8 +4,8 @@ import { Phone, Menu, X, ChevronDown } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { gtagReportCallConversion } from '../../lib/gtag';
 
-const PHONE = '(226) 448-1189';
-const PHONE_HREF = 'tel:+12264481189';
+const PHONE = '(844) 320-1928';
+const PHONE_HREF = 'tel:+18443201928';
 
 const navLinks = [
   { label: 'Home', href: '/' },

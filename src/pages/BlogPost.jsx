@@ -8,8 +8,8 @@ import BreadcrumbSchema from '../components/seo/BreadcrumbSchema';
 import CTASection from '../components/common/CTASection';
 
 const BASE_URL = 'https://weatherguardcoating.ca';
-const PHONE = '(226) 448-1189';
-const PHONE_HREF = 'tel:+12264481189';
+const PHONE = '(844) 320-1928';
+const PHONE_HREF = 'tel:+18443201928';
 
 /**
  * Renders markdown-like blog content with proper HTML semantics.
@@ -306,7 +306,7 @@ export default function BlogPost() {
 
         <CTASection
           title="Questions? We're Happy to Help."
-          subtitle="Whether you're ready to book or just need advice, call us at (226) 448-1189. No pressure."
+          subtitle="Whether you're ready to book or just need advice, call us at (844) 320-1928. No pressure."
         />
       </main>
     </>

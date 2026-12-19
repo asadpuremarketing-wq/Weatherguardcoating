@@ -107,8 +107,8 @@ export default function WhyUs() {
           </a>
           <p className="text-gray-600 text-xs mt-4">
             Prefer to talk first?{' '}
-            <a href="tel:+12264481189" className="text-gold font-semibold hover:underline">
-              Call (226) 448-1189
+            <a href="tel:+18443201928" className="text-gold font-semibold hover:underline">
+              Call (844) 320-1928
             </a>{' '}
             , we're happy to answer your questions.
           </p>

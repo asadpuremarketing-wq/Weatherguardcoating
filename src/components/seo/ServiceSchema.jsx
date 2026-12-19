@@ -18,7 +18,7 @@ export default function ServiceSchema({ service }) {
       '@id': 'https://weatherguardcoating.ca/#business',
       name: 'Weather Guard Coating',
       url: 'https://weatherguardcoating.ca',
-      telephone: '+12264481189',
+      telephone: '+18443201928',
       address: {
         '@type': 'PostalAddress',
         streetAddress: '611 Wonderland Rd N unit 225',

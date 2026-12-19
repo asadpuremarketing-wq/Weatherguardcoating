@@ -137,7 +137,7 @@ export default function Blog() {
 
         <CTASection
           title="Ready for a Free Estimate?"
-          subtitle="Our articles are free and so are our estimates. Call (226) 448-1189 or fill out a quick form."
+          subtitle="Our articles are free and so are our estimates. Call (844) 320-1928 or fill out a quick form."
         />
       </main>
     </>

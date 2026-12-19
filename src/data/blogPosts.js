@@ -126,7 +126,7 @@ We've been painting homes in London, Ontario since 1989. Every project includes:
 - 3-year workmanship warranty
 - Clean-up daily, final walkthrough with you before we leave
 
-**Call us today for a free estimate: (226) 448-1189**
+**Call us today for a free estimate: (844) 320-1928**
 
 We serve all of London and surrounding areas including St. Thomas, Strathroy, Woodstock, and up to 160km from London.
     `,
@@ -211,7 +211,7 @@ Good news: **interior painting can be done year-round** in Ontario. Temperature 
 
 Weather Guard Coating handles exterior projects throughout London, ON and surrounding communities. We schedule projects during optimal weather windows and monitor forecasts to ensure your paint job cures perfectly.
 
-**Call (226) 448-1189** for a free estimate, we'll recommend the best timing for your specific project.
+**Call (844) 320-1928** for a free estimate, we'll recommend the best timing for your specific project.
     `,
   },
   {
@@ -329,7 +329,7 @@ Before signing a contract, verify:
 
 We've handled commercial projects in London, Ontario since 1995, from small office refreshes to large multi-building complexes. Our crews are fully WSIB certified, we carry $5M commercial liability, and we have the scheduling flexibility to work around your business.
 
-**Call (226) 448-1189** or email WeatherGuardcoating@gmail.com for a commercial painting consultation and free estimate.
+**Call (844) 320-1928** or email WeatherGuardcoating@gmail.com for a commercial painting consultation and free estimate.
     `,
   },
   {
@@ -447,7 +447,7 @@ We provide free, detailed quotes for all farm painting projects, contact us to s
 
 We've been painting agricultural structures across London, Strathroy, Woodstock, Tillsonburg, and throughout Southwestern Ontario for over 20 years. We have the equipment, experience, and products to handle large agricultural projects safely and efficiently.
 
-**Call (226) 448-1189** to schedule a free site visit and estimate for your farm painting project.
+**Call (844) 320-1928** to schedule a free site visit and estimate for your farm painting project.
     `,
   },
   {
@@ -566,7 +566,7 @@ Most commercial roofs in the 3,000 to 10,000 sq ft range take 2 to 4 days to com
 
 Weather Guard Coating provides free roof assessments to determine whether your flat roof is a good candidate for coating. We'll give you an honest assessment, and if your roof needs replacement, we'll tell you that too.
 
-**Call (226) 448-1189** or email WeatherGuardcoating@gmail.com to schedule your free roof inspection.
+**Call (844) 320-1928** or email WeatherGuardcoating@gmail.com to schedule your free roof inspection.
 
 We serve London, ON and all surrounding commercial and industrial properties within a 160km radius.
     `,
@@ -727,7 +727,7 @@ We know this checklist because we tick every box on it. Here's what we provide o
 ✅ Verified five-star reviews from London homeowners and businesses on Google
 ✅ Fixed crew, the same professional team on your project start to finish
 
-**Call (226) 448-1189** for your free, no-pressure estimate. We'll give you a detailed proposal and answer every question, whether or not you choose us.
+**Call (844) 320-1928** for your free, no-pressure estimate. We'll give you a detailed proposal and answer every question, whether or not you choose us.
     `,
   },
 ];
