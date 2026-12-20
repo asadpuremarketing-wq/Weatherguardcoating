@@ -67,7 +67,7 @@ export default function Header() {
       {/* Top bar, phone strip (prominent for call conversion) */}
       <div className="bg-charcoal text-white py-2 hidden sm:block">
         <div className="container-custom flex items-center justify-between">
-          <span className="text-gray-400 text-xs">Serving London &amp; Surrounding Ontario, Residential · Commercial · Farm · Roof Coating</span>
+          <span className="text-gray-400 text-xs">Residential · Commercial · Farm · Roof Coating</span>
           <a
             href={PHONE_HREF}
             className="flex items-center gap-2 font-bold text-sm hover:text-gold-light transition-colors group"

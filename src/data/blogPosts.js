@@ -1,31 +1,31 @@
 ﻿/**
- * Blog posts data for Weather Guard Coating, London, Ontario
+ * Blog posts data for Weather Guard Coating
  * Each post targets specific local SEO keywords.
  */
 
 export const blogPosts = [
   {
-    slug: 'house-painting-cost-london-ontario',
-    title: 'How Much Does House Painting Cost in London, Ontario? (2025 Guide)',
-    excerpt: 'Wondering what house painting costs in London, Ontario? Real price ranges and what affects the final cost.',
+    slug: 'house-painting-cost-guide',
+    title: 'How Much Does House Painting Cost? (2025 Guide)',
+    excerpt: 'Wondering what house painting costs? Real price ranges and what affects the final cost.',
     date: '2025-03-15',
     author: 'Weather Guard Coating',
     category: 'Residential',
     readTime: '6 min read',
     image: '/images/service-residential.webp',
-    keywords: ['house painting cost London Ontario', 'painting contractor price London ON', 'exterior painting cost Ontario', 'interior painting price London'],
+    keywords: ['house painting cost', 'painting contractor price', 'exterior painting cost Ontario', 'interior painting price'],
     content: `
-## How Much Does House Painting Cost in London, Ontario? (2025 Guide)
+## How Much Does House Painting Cost? (2025 Guide)
 
-If you're a London homeowner thinking about refreshing your home's interior or exterior, one of the first questions you'll ask is: **how much does house painting cost?**
+If you're a homeowner thinking about refreshing your home's interior or exterior, one of the first questions you'll ask is: **how much does house painting cost?**
 
-The honest answer is, it depends. But after 35+ years of painting homes across London and Southwestern Ontario, we can give you real numbers based on actual local projects.
+The honest answer is, it depends. But after 35+ years of painting homes, we can give you real numbers based on actual local projects.
 
 ---
 
-### Average House Painting Costs in London, Ontario
+### Average House Painting Costs
 
-Here's what homeowners in London, ON typically pay in 2025:
+Here's what homeowners typically pay in 2025:
 
 | Project Type | Average Cost Range |
 |---|---|
@@ -35,11 +35,11 @@ Here's what homeowners in London, ON typically pay in 2025:
 | Exterior (large home) | $5,000 to $12,000+ |
 | Interior + Exterior combo | $7,000 to $18,000 |
 
-These ranges are based on typical London, Ontario homes. Your actual cost will vary based on the factors below.
+These ranges are based on typical Ontario homes. Your actual cost will vary based on the factors below.
 
 ---
 
-### What Affects Painting Costs in London, ON?
+### What Affects Painting Costs?
 
 **1. Size of the Home**
 This is the biggest factor. Painters typically charge by square footage. A 1,200 sq ft bungalow costs significantly less than a 3,500 sq ft two-storey home.
@@ -57,11 +57,11 @@ We use Sherwin-Williams and Benjamin Moore products exclusively. These cost more
 Multi-storey homes, steep rooflines, and hard-to-reach areas require more equipment and time. If your home has a lot of gables or architectural details, expect higher costs.
 
 **6. Time of Year**
-Exterior painting in London, ON is best done May through October. Peak season (June to August) can mean longer wait times and slightly higher demand pricing.
+Exterior painting in Ontario is best done May through October. Peak season (June to August) can mean longer wait times and slightly higher demand pricing.
 
 ---
 
-### Interior Painting Costs in London, Ontario
+### Interior Painting Costs
 
 For interior painting, most professionals charge either:
 - **Per room**: $300 to $700 depending on room size, ceiling height, and condition
@@ -82,9 +82,9 @@ For interior painting, most professionals charge either:
 
 ---
 
-### Exterior Painting Costs in London, Ontario
+### Exterior Painting Costs
 
-Exterior jobs are priced by square footage of paintable surface (not floor area). A typical modest London home might have 1,200 to 1,800 sq ft of exterior surface.
+Exterior jobs are priced by square footage of paintable surface (not floor area). A typical modest home might have 1,200 to 1,800 sq ft of exterior surface.
 
 **What's typically included:**
 - Pressure washing
@@ -115,9 +115,9 @@ The cheapest quote rarely means the best deal. Here's what to look for:
 
 ---
 
-### Why London Homeowners Choose Weather Guard Coating
+### Why Homeowners Choose Weather Guard Coating
 
-We've been painting homes in London, Ontario since 1989. Every project includes:
+We've been painting homes since 1989. Every project includes:
 
 - Free, detailed written estimate
 - Clear project timeline
@@ -127,8 +127,6 @@ We've been painting homes in London, Ontario since 1989. Every project includes:
 - Clean-up daily, final walkthrough with you before we leave
 
 **Call us today for a free estimate: (844) 320-1928**
-
-We serve all of London and surrounding areas including St. Thomas, Strathroy, Woodstock, and up to 160km from London.
     `,
   },
   {
@@ -140,13 +138,13 @@ We serve all of London and surrounding areas including St. Thomas, Strathroy, Wo
     category: 'Residential',
     readTime: '5 min read',
     image: '/images/service-residential.webp',
-    keywords: ['best time to paint exterior Ontario', 'exterior painting season Ontario', 'when to paint house exterior London ON', 'winter painting Ontario'],
+    keywords: ['best time to paint exterior Ontario', 'exterior painting season Ontario', 'when to paint house exterior', 'winter painting Ontario'],
     content: `
 ## Best Time of Year to Paint Your Home's Exterior in Ontario
 
 Ontario's climate is one of the most challenging for exterior painting in North America. Freezing winters, humid summers, and unpredictable springs mean timing your exterior painting project correctly can be the difference between a paint job that lasts 10 years and one that starts peeling in 18 months.
 
-After 35+ years of painting homes in London and across Southwestern Ontario, we know exactly when to paint, and when not to.
+After 35+ years of painting homes, we know exactly when to paint, and when not to.
 
 ---
 
@@ -162,10 +160,10 @@ The best time to paint your home's exterior in Ontario is **May through mid-Octo
 
 ---
 
-### Month-by-Month Breakdown for London, Ontario
+### Month-by-Month Breakdown for Ontario
 
 **March to April: Risky**
-Spring in London is unpredictable. Overnight temperatures frequently dip below freezing through April. Some warm weeks in late April can work, but you risk sudden cold snaps. We typically don't start exterior projects until late April at the earliest.
+Spring in Ontario is unpredictable. Overnight temperatures frequently dip below freezing through April. Some warm weeks in late April can work, but you risk sudden cold snaps. We typically don't start exterior projects until late April at the earliest.
 
 **May: Good**
 May is usually safe by mid-month. Temperatures are rising, frost risk is dropping, and your paint contractor has more availability before peak season.
@@ -174,7 +172,7 @@ May is usually safe by mid-month. Temperatures are rising, frost risk is droppin
 This is the prime painting window. Temperatures are consistent, curing conditions are excellent, and the long days allow full work days. Book early, this is when everyone wants their home painted.
 
 **October: Manageable**
-Early October can still be excellent. By mid-to-late October in London, overnight temperatures start dropping toward freezing, which limits the window. A skilled contractor can still complete projects in early October with the right timing.
+Early October can still be excellent. By mid-to-late October, overnight temperatures start dropping toward freezing, which limits the window. A skilled contractor can still complete projects in early October with the right timing.
 
 **November to April: Avoid**
 We don't recommend exterior painting during Ontario winters. Even "warm" winter days aren't suitable, paint doesn't cure properly below about 7°C, and overnight freezing temperatures will ruin a paint job applied days earlier.
@@ -209,27 +207,27 @@ Good news: **interior painting can be done year-round** in Ontario. Temperature 
 
 ### Ready to Plan Your Exterior Painting Project?
 
-Weather Guard Coating handles exterior projects throughout London, ON and surrounding communities. We schedule projects during optimal weather windows and monitor forecasts to ensure your paint job cures perfectly.
+Weather Guard Coating schedules projects during optimal weather windows and monitors forecasts to ensure your paint job cures perfectly.
 
 **Call (844) 320-1928** for a free estimate, we'll recommend the best timing for your specific project.
     `,
   },
   {
-    slug: 'commercial-painting-london-ontario',
-    title: 'Commercial Painting in London, Ontario: What Business Owners Need to Know',
-    excerpt: 'Planning a commercial painting project in London, Ontario? What to know before you hire a contractor.',
+    slug: 'commercial-painting-guide',
+    title: 'Commercial Painting: What Business Owners Need to Know',
+    excerpt: 'Planning a commercial painting project? What to know before you hire a contractor.',
     date: '2025-01-28',
     author: 'Weather Guard Coating',
     category: 'Commercial',
     readTime: '7 min read',
     image: '/images/service-commercial.webp',
-    keywords: ['commercial painting London Ontario', 'office painting London ON', 'commercial painter London Ontario', 'commercial painting contractor Ontario'],
+    keywords: ['commercial painting', 'office painting', 'commercial painter', 'commercial painting contractor Ontario'],
     content: `
-## Commercial Painting in London, Ontario: What Business Owners Need to Know
+## Commercial Painting: What Business Owners Need to Know
 
 Your building's appearance sends a message, to customers, employees, and the community. A fresh, professional paint job can increase perceived property value, create a better first impression, and even boost employee morale. But commercial painting is fundamentally different from residential work, and choosing the wrong contractor can cost you far more than a bad paint job.
 
-Here's what London business owners need to know before hiring a commercial painting contractor.
+Here's what business owners need to know before hiring a commercial painting contractor.
 
 ---
 
@@ -249,9 +247,9 @@ Commercial buildings often involve concrete block, drywall, metal, or masonry su
 
 ---
 
-### Types of Commercial Painting Projects in London, ON
+### Types of Commercial Painting Projects
 
-We handle all types of commercial painting for London businesses, including:
+We handle all types of commercial painting for businesses, including:
 
 **Office Buildings**
 Interior painting during evenings and weekends to minimize employee disruption. Colour consultation available to align with brand standards.
@@ -269,13 +267,13 @@ Hallways, stairwells, common areas, and building exteriors for apartments, condo
 Fast dry times, odour management, and scheduling around service hours. We understand that a restaurant can't afford to be closed.
 
 **Property Management**
-We work with London property managers for ongoing maintenance painting contracts, regular touch-ups, unit turns, and building refreshes.
+We work with property managers for ongoing maintenance painting contracts, regular touch-ups, unit turns, and building refreshes.
 
 ---
 
 ### How to Minimize Business Disruption During a Commercial Paint Job
 
-This is the most common concern we hear from London business owners. Here's how we manage it:
+This is the most common concern we hear from business owners. Here's how we manage it:
 
 **1. Phased painting schedules**
 We identify which areas can be closed temporarily and work through the building in phases, keeping most of your space operational at all times.
@@ -291,7 +289,7 @@ Every commercial job has a dedicated project manager who coordinates with you da
 
 ---
 
-### What Does Commercial Painting Cost in London, Ontario?
+### What Does Commercial Painting Cost?
 
 Commercial painting is typically priced by square foot of paintable surface, and costs vary significantly based on:
 
@@ -301,7 +299,7 @@ Commercial painting is typically priced by square foot of paintable surface, and
 - Scheduling requirements (overtime for evenings/weekends)
 - Prep work needed (very important in older buildings)
 
-**Rough ranges for London commercial projects:**
+**Rough ranges for commercial projects:**
 - Small office interior (2,000 sq ft): $4,000 to $9,000
 - Medium retail or warehouse (10,000 sq ft): $15,000 to $35,000+
 - Building exterior (medium commercial): $8,000 to $25,000
@@ -310,14 +308,14 @@ We always provide detailed written estimates with complete scope before any work
 
 ---
 
-### Checklist: Hiring a Commercial Painter in London, Ontario
+### Checklist: Hiring a Commercial Painter
 
 Before signing a contract, verify:
 
 - [ ] **Commercial general liability: $5M minimum**
 - [ ] **WSIB coverage for all workers**
 - [ ] **Written detailed estimate** (not verbal)
-- [ ] **References from similar London commercial projects**
+- [ ] **References from similar commercial projects**
 - [ ] **Experience with your specific surface type**
 - [ ] **Flexible scheduling options**
 - [ ] **Warranty on workmanship**
@@ -325,9 +323,9 @@ Before signing a contract, verify:
 
 ---
 
-### Weather Guard Coating, London's Commercial Painting Contractor
+### Weather Guard Coating, Your Commercial Painting Contractor
 
-We've handled commercial projects in London, Ontario since 1995, from small office refreshes to large multi-building complexes. Our crews are fully WSIB certified, we carry $5M commercial liability, and we have the scheduling flexibility to work around your business.
+We've handled commercial projects since 1995, from small office refreshes to large multi-building complexes. Our crews are fully WSIB certified, we carry $5M commercial liability, and we have the scheduling flexibility to work around your business.
 
 **Call (844) 320-1928** or email WeatherGuardcoating@gmail.com for a commercial painting consultation and free estimate.
     `,
@@ -341,13 +339,13 @@ We've handled commercial projects in London, Ontario since 1995, from small offi
     category: 'Agricultural',
     readTime: '6 min read',
     image: '/images/service-farm.webp',
-    keywords: ['barn painting Ontario', 'farm painting London Ontario', 'agricultural painting Ontario', 'barn coating Ontario winters', 'silo painting Ontario'],
+    keywords: ['barn painting Ontario', 'farm painting', 'agricultural painting Ontario', 'barn coating Ontario winters', 'silo painting Ontario'],
     content: `
 ## Barn & Farm Painting That Survives Ontario Winters, What You Need to Know
 
 Ontario's agricultural landscape is dotted with barns, silos, machine sheds, and outbuildings that take a beating every single year. Freeze-thaw cycles, heavy snow loads, UV exposure, and agricultural moisture create conditions that chew through inadequate coatings in 2 to 3 years.
 
-If you've ever repainted a barn only to watch the paint start failing 18 months later, you know the frustration. After 20+ years of agricultural painting across Southwestern Ontario, here's what we've learned about what actually works.
+If you've ever repainted a barn only to watch the paint start failing 18 months later, you know the frustration. After 20+ years of agricultural painting, here's what we've learned about what actually works.
 
 ---
 
@@ -443,27 +441,27 @@ We provide free, detailed quotes for all farm painting projects, contact us to s
 
 ---
 
-### Weather Guard Coating, Serving Southwestern Ontario Farm Properties
+### Weather Guard Coating, Farm Painting Specialists
 
-We've been painting agricultural structures across London, Strathroy, Woodstock, Tillsonburg, and throughout Southwestern Ontario for over 20 years. We have the equipment, experience, and products to handle large agricultural projects safely and efficiently.
+We've been painting agricultural structures for over 20 years. We have the equipment, experience, and products to handle large agricultural projects safely and efficiently.
 
 **Call (844) 320-1928** to schedule a free site visit and estimate for your farm painting project.
     `,
   },
   {
-    slug: 'flat-roof-coating-vs-replacement-london-on',
-    title: 'Flat Roof Coating vs. Replacement in London, Ontario: What\'s Worth It?',
-    excerpt: 'Should you coat or replace your flat roof in London, Ontario? When each option makes sense, and what they cost.',
+    slug: 'flat-roof-coating-vs-replacement',
+    title: 'Flat Roof Coating vs. Replacement: What\'s Worth It?',
+    excerpt: 'Should you coat or replace your flat roof? When each option makes sense, and what they cost.',
     date: '2024-12-05',
     author: 'Weather Guard Coating',
     category: 'Roof Coating',
     readTime: '7 min read',
     image: '/images/service-roof.webp',
-    keywords: ['flat roof coating London Ontario', 'roof coating vs replacement London ON', 'roof coating cost Ontario', 'flat roof repair London Ontario', 'elastomeric roof coating Ontario'],
+    keywords: ['flat roof coating', 'roof coating vs replacement', 'roof coating cost Ontario', 'flat roof repair', 'elastomeric roof coating Ontario'],
     content: `
-## Flat Roof Coating vs. Replacement in London, Ontario: What's Worth It?
+## Flat Roof Coating vs. Replacement: What's Worth It?
 
-If you own a commercial building, industrial property, or flat-roofed home in London, Ontario, you've probably faced this decision: **repair, coat, or fully replace?**
+If you own a commercial building, industrial property, or flat-roofed home, you've probably faced this decision: **repair, coat, or fully replace?**
 
 Roof replacement is expensive, often $10,000 to $40,000+ for a commercial flat roof. But ignoring a failing roof is even more costly when water infiltration damages your interior. The good news: in many cases, a professional roof coating can extend your roof's life by 10 to 15 years at a fraction of replacement cost.
 
@@ -485,7 +483,7 @@ Common coating systems include elastomeric acrylic, silicone, polyurethane, and 
 
 ---
 
-### When Roof Coating Makes Sense in London, ON
+### When Roof Coating Makes Sense
 
 Roof coating is the right choice when:
 
@@ -496,7 +494,7 @@ Roof coating is the right choice when:
 ✅ **You want energy efficiency**, reflective coatings significantly reduce summer cooling costs
 ✅ **Budget is a consideration**, coating costs a fraction of replacement
 
-**Roof coating systems we commonly apply in London, ON:**
+**Roof coating systems we commonly apply:**
 - Elastomeric acrylic (most common for light commercial)
 - Silicone (best for ponding water areas)
 - Polyurethane (highest durability, good for high-traffic areas)
@@ -518,9 +516,9 @@ When replacement is needed, it's better to know up front. A reputable contractor
 
 ---
 
-### Cost Comparison: Coating vs. Replacement in London, Ontario
+### Cost Comparison: Coating vs. Replacement
 
-Here's a realistic cost comparison for a 5,000 sq ft commercial flat roof in London, ON:
+Here's a realistic cost comparison for a 5,000 sq ft commercial flat roof:
 
 | Option | Typical Cost Range | Lifespan Added |
 |---|---|---|
@@ -530,20 +528,20 @@ Here's a realistic cost comparison for a 5,000 sq ft commercial flat roof in Lon
 | TPO membrane replacement | $30,000 to $55,000 | 20 to 30 years |
 | EPDM rubber replacement | $25,000 to $50,000 | 20 to 30 years |
 
-For most commercial buildings in London under 20 years old with a reasonably intact roof, **coating delivers the best return on investment**, extending life at a fraction of the cost.
+For most commercial buildings under 20 years old with a reasonably intact roof, **coating delivers the best return on investment**, extending life at a fraction of the cost.
 
 ---
 
 ### Ontario's Climate Makes Roof Coatings Even More Valuable
 
-London, Ontario gets significant temperature swings, from -25°C winters to +35°C summers. This thermal cycling is the leading cause of flat roof joint and seam failure.
+Ontario gets significant temperature swings, from -25°C winters to +35°C summers. This thermal cycling is the leading cause of flat roof joint and seam failure.
 
 Elastomeric roof coatings are specifically designed for climates like Ontario's:
 - They expand and contract with temperature changes without cracking
 - They form a seamless membrane without joints to fail
 - Reflective coatings reduce summer heat buildup, lowering cooling costs and thermal stress
 
-Many London commercial and industrial clients see energy savings that offset a significant portion of the coating cost over 5 to 7 years.
+Many commercial and industrial clients see energy savings that offset a significant portion of the coating cost over 5 to 7 years.
 
 ---
 
@@ -562,31 +560,29 @@ Most commercial roofs in the 3,000 to 10,000 sq ft range take 2 to 4 days to com
 
 ---
 
-### Get a Free Roof Assessment in London, Ontario
+### Get a Free Roof Assessment
 
 Weather Guard Coating provides free roof assessments to determine whether your flat roof is a good candidate for coating. We'll give you an honest assessment, and if your roof needs replacement, we'll tell you that too.
 
 **Call (844) 320-1928** or email WeatherGuardcoating@gmail.com to schedule your free roof inspection.
-
-We serve London, ON and all surrounding commercial and industrial properties within a 160km radius.
     `,
   },
   {
-    slug: 'how-to-choose-painting-contractor-london-ontario',
-    title: 'How to Choose a Painting Contractor in London, Ontario (Complete Checklist)',
-    excerpt: 'Not all painting contractors are equal. A checklist for finding a reliable, insured painter in London, Ontario.',
+    slug: 'how-to-choose-painting-contractor',
+    title: 'How to Choose a Painting Contractor (Complete Checklist)',
+    excerpt: 'Not all painting contractors are equal. A checklist for finding a reliable, insured painter.',
     date: '2024-11-18',
     author: 'Weather Guard Coating',
     category: 'Tips',
     readTime: '8 min read',
     image: '/images/service-residential.webp',
-    keywords: ['how to choose painting contractor London Ontario', 'best painting contractor London ON', 'painting company London Ontario', 'hiring painter London Ontario checklist'],
+    keywords: ['how to choose painting contractor', 'best painting contractor', 'painting company', 'hiring painter checklist'],
     content: `
-## How to Choose a Painting Contractor in London, Ontario (Complete Checklist)
+## How to Choose a Painting Contractor (Complete Checklist)
 
-Choosing the wrong painting contractor is one of the most common and costly home improvement mistakes London homeowners make. A bad paint job doesn't just look terrible, it can damage your property, void warranties, and cost you double to fix.
+Choosing the wrong painting contractor is one of the most common and costly home improvement mistakes homeowners make. A bad paint job doesn't just look terrible, it can damage your property, void warranties, and cost you double to fix.
 
-After 35+ years in the painting industry in London, Ontario, we've seen everything. Here's the complete guide to finding a painting contractor you can actually trust.
+After 35+ years in the painting industry, we've seen everything. Here's the complete guide to finding a painting contractor you can actually trust.
 
 ---
 
@@ -627,7 +623,7 @@ Google reviews are valuable but require some analysis:
 - Look for a consistent pattern of reviews over multiple years, not a sudden burst of 25 reviews last month
 - Read the negative reviews. How did the contractor respond? A professional, constructive response suggests a business that takes accountability seriously.
 - Look for reviews that mention specific details: the quality of prep work, crew professionalism, adherence to timeline. Generic "great job!" reviews tell you less.
-- Check if reviews mention London and surrounding areas, local experience matters.
+- Check if reviews mention projects like yours, relevant experience matters.
 
 **Target minimum:** 4.5+ stars with 30+ reviews for a residential project contractor.
 
@@ -679,11 +675,11 @@ These paints cost $70 to $120+ per gallon but last 2 to 3x longer than budget pa
 
 🚩 **Pressure to sign quickly**, "this price is only good today" is a sales tactic, not professional business practice
 
-🚩 **Can start tomorrow**, reputable contractors in London book out 2 to 6 weeks. If they can start immediately, ask why.
+🚩 **Can start tomorrow**, reputable contractors book out 2 to 6 weeks. If they can start immediately, ask why.
 
 🚩 **No written contract**, never proceed without a signed contract detailing scope, products, timeline, and warranty
 
-🚩 **Extremely low quote**, the industry average in London for good residential work is well established. 40% below market almost always means corners are being cut somewhere.
+🚩 **Extremely low quote**, the industry average for good residential work is well established. 40% below market almost always means corners are being cut somewhere.
 
 ---
 
@@ -710,12 +706,12 @@ Before signing:
 - [ ] Start and end dates confirmed in contract
 - [ ] 3+ year warranty included
 - [ ] Google reviews checked (4.5+ stars)
-- [ ] At least 2 to 3 references from local London projects
+- [ ] At least 2 to 3 references from recent local projects
 - [ ] Payment schedule in writing
 
 ---
 
-### Why Homeowners in London Trust Weather Guard Coating
+### Why Homeowners Trust Weather Guard Coating
 
 We know this checklist because we tick every box on it. Here's what we provide on every project:
 
@@ -724,7 +720,7 @@ We know this checklist because we tick every box on it. Here's what we provide o
 ✅ Detailed written estimates with exact product specifications
 ✅ Sherwin-Williams and Benjamin Moore products only
 ✅ 3-year workmanship warranty in writing
-✅ Verified five-star reviews from London homeowners and businesses on Google
+✅ Verified five-star reviews from homeowners and businesses on Google
 ✅ Fixed crew, the same professional team on your project start to finish
 
 **Call (844) 320-1928** for your free, no-pressure estimate. We'll give you a detailed proposal and answer every question, whether or not you choose us.

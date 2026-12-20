@@ -1,6 +1,6 @@
 ﻿import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
-import { Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, Mail, Clock } from 'lucide-react';
 import LeadForm from '../components/common/LeadForm';
 import BreadcrumbSchema from '../components/seo/BreadcrumbSchema';
 
@@ -16,12 +16,12 @@ export default function Contact() {
         <title>Contact Weather Guard Coating | Free Estimate</title>
         <meta
           name="description"
-          content="Get a free painting estimate from Weather Guard Coating in London, Ontario. Call or request a quote online."
+          content="Get a free painting estimate from Weather Guard Coating. Call or request a quote online."
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={`${BASE_URL}/contact`} />
-        <meta property="og:title" content="Contact Weather Guard Coating | London Ontario Painting Contractor" />
-        <meta property="og:description" content="Get a free estimate from London Ontario's trusted painting contractor. Call (844) 320-1928. 24 hour response guaranteed." />
+        <meta property="og:title" content="Contact Weather Guard Coating | Painting Contractor" />
+        <meta property="og:description" content="Get a free estimate from a trusted painting contractor. Call (844) 320-1928. 24 hour response guaranteed." />
         <meta property="og:url" content={`${BASE_URL}/contact`} />
         <meta property="og:type" content="website" />
       </Helmet>
@@ -95,16 +95,6 @@ export default function Contact() {
                     </li>
                     <li className="flex items-start gap-3">
                       <div className="w-10 h-10 bg-gold/10 rounded-lg flex items-center justify-center shrink-0">
-                        <MapPin size={17} className="text-gold" />
-                      </div>
-                      <div>
-                        <p className="text-xs text-gray-500 mb-0.5">Location</p>
-                        <p className="font-semibold text-charcoal text-sm">London, Ontario, Canada</p>
-                        <p className="text-gray-400 text-xs">Serving 160km radius</p>
-                      </div>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <div className="w-10 h-10 bg-gold/10 rounded-lg flex items-center justify-center shrink-0">
                         <Clock size={17} className="text-gold" />
                       </div>
                       <div>
@@ -116,19 +106,6 @@ export default function Contact() {
                   </ul>
                 </div>
 
-                {/* Google Maps embed */}
-                <div className="rounded-2xl overflow-hidden shadow-card border border-gray-200 aspect-[4/3] relative">
-                  <iframe
-                    title="Weather Guard Coating Location, 611 Wonderland Rd N, London ON"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2919.3!2d-81.2753!3d42.9949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s611+Wonderland+Rd+N%2C+London%2C+ON+N6H+5N7!5e0!3m2!1sen!2sca!4v1"
-                    width="100%"
-                    height="100%"
-                    style={{ border: 0, position: 'absolute', inset: 0 }}
-                    allowFullScreen=""
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
-                  />
-                </div>
               </motion.div>
             </div>
           </div>

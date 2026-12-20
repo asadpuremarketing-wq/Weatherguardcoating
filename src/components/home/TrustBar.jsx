@@ -1,21 +1,20 @@
 import { motion } from 'framer-motion';
-import { Clock, Award, Shield, MapPin } from 'lucide-react';
+import { Clock, Award, Shield } from 'lucide-react';
 
 const trustItems = [
   { icon: Clock,  number: '35+',    label: 'Years Experience',   sub: 'Est. 1989' },
   { icon: Award,  number: '1,000+', label: 'Projects Completed', sub: 'Across Ontario' },
   { icon: Shield, number: '100%',   label: 'Fully Insured',      sub: '$5M Liability' },
-  { icon: MapPin, number: '160km',  label: 'Service Radius',     sub: 'From London, ON' },
 ];
 
 /**
- * Trust bar — 4 key credibility stats.
+ * Trust bar — 3 key credibility stats.
  */
 export default function TrustBar() {
   return (
     <section className="bg-white border-y border-gray-100" aria-label="Trust indicators">
       <div className="container-custom">
-        <div className="grid grid-cols-2 lg:grid-cols-4 divide-x divide-gray-100">
+        <div className="grid grid-cols-3 divide-x divide-gray-100">
           {trustItems.map(({ icon: Icon, number, label, sub }, i) => (
             <motion.div
               key={label}

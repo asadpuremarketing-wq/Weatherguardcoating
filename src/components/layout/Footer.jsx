@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, Mail, Clock } from 'lucide-react';
 import { gtagReportCallConversion } from '../../lib/gtag';
 
 const PHONE = '(844) 320-1928';
@@ -44,18 +44,6 @@ const footerLinks = {
     { label: 'Blog', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ],
-  areas: [
-    'London, ON',
-    'St. Thomas, ON',
-    'Strathroy, ON',
-    'Woodstock, ON',
-    'Stratford, ON',
-    'Kitchener-Waterloo',
-    'Tillsonburg, ON',
-    'Sarnia, ON',
-    'Ingersoll, ON',
-    'Brantford, ON',
-  ],
 };
 
 export default function Footer() {
@@ -76,7 +64,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
-              Serving Southwestern Ontario for over 35 years. Professional painting and coatings for residential, commercial, farm, and industrial properties.
+              Over 35 years of experience. Professional painting and coatings for residential, commercial, farm, and industrial properties.
             </p>
             {/* Social links */}
             <div className="flex items-center gap-3">
@@ -133,12 +121,6 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-            <h3 className="text-white font-bold text-sm uppercase tracking-wider mb-4 mt-6">Service Areas</h3>
-            <ul className="space-y-1.5">
-              {footerLinks.areas.map((area) => (
-                <li key={area} className="text-gray-400 text-sm">{area}</li>
-              ))}
-            </ul>
           </div>
 
           {/* Contact column */}
@@ -156,10 +138,6 @@ export default function Footer() {
                   <Mail size={15} className="mt-0.5 shrink-0 group-hover:text-gold" />
                   <span className="text-sm">{EMAIL}</span>
                 </a>
-              </li>
-              <li className="flex items-start gap-3 text-gray-400">
-                <MapPin size={15} className="mt-0.5 shrink-0" />
-                <span className="text-sm">611 Wonderland Rd N, Unit 225<br />London, Ontario N6H 5N7</span>
               </li>
               <li className="flex items-start gap-3 text-gray-400">
                 <Clock size={15} className="mt-0.5 shrink-0" />

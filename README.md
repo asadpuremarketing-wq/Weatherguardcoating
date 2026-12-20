@@ -1,6 +1,6 @@
 # Weather Guard Coatings — Website
 
-A production-ready website for **Weather Guard Coatings**, a professional painting contractor serving London and Southwestern Ontario.
+A production-ready website for **Weather Guard Coatings**, a professional painting contractor.
 
 ## Tech Stack
 
@@ -76,8 +76,7 @@ src/
 │   │   ├── BeforeAfter.jsx   # Interactive drag slider
 │   │   ├── ServicesSnapshot.jsx
 │   │   ├── ProcessSection.jsx
-│   │   ├── WhyUs.jsx         # Dark background trust cards
-│   │   └── ServiceArea.jsx
+│   │   └── WhyUs.jsx         # Dark background trust cards
 │   └── common/
 │       ├── LeadForm.jsx      # React Hook Form + Zod validation
 │       ├── ReviewCard.jsx
@@ -134,7 +133,6 @@ src/
 | Services | `src/data/services.js` |
 | Reviews | `src/data/reviews.js` |
 | Portfolio | `src/data/portfolio.js` |
-| Google Maps | `src/components/home/ServiceArea.jsx` + `src/pages/Contact.jsx` |
 
 ### Connect Google Analytics
 

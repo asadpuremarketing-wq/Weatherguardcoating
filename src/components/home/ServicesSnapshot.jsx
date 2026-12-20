@@ -44,7 +44,7 @@ export default function ServicesSnapshot() {
           </h2>
           <div className="section-divider mb-5" />
           <p className="text-gray-500 max-w-lg mx-auto text-[0.9375rem] leading-relaxed">
-            Whether it's a home in London, a commercial building, a working farm, or a flat roof , 
+            Whether it's a home, a commercial building, a working farm, or a flat roof , 
             we have the crew, equipment, and 35 years of experience to do it right.
           </p>
         </motion.div>

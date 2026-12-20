@@ -10,7 +10,7 @@ export const services = [
     fullDesc: 'Your home deserves expert care. We deliver premium interior and exterior residential painting with careful prep work, quality materials, and clean, professional execution every time.',
     icon: '🏠',
     image: '/images/service-residential.webp',
-    imageAlt: 'Freshly painted residential home exterior in London, Ontario',
+    imageAlt: 'Freshly painted residential home exterior',
     features: [
       'Interior & Exterior',
       'Full Surface Preparation',
@@ -38,7 +38,7 @@ export const services = [
     fullDesc: 'We handle commercial projects of all sizes, from office buildings to retail spaces, with minimal disruption to your business operations. Night and weekend scheduling available.',
     icon: '🏢',
     image: '/images/service-commercial.webp',
-    imageAlt: 'Painted commercial office building in London, Ontario',
+    imageAlt: 'Painted commercial office building',
     features: [
       'Day, Night & Weekend Scheduling',
       'Project Management Included',

@@ -37,7 +37,7 @@ export default function BeforeAfter() {
           <div className="section-divider mb-5" />
           <p className="text-gray-500 max-w-xl mx-auto text-[0.9375rem] leading-relaxed">
             See how the right prep, materials, and workmanship change the final result.
-            Every project below is a real job completed by our team across Southwestern Ontario.
+            Every project below is a real job completed by our team.
           </p>
         </motion.div>
 

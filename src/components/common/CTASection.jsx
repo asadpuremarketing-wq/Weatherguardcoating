@@ -16,7 +16,7 @@ export default function CTASection({
   subtitle = "Honest pricing. An experienced team. A no-pressure estimate, delivered within 24 hours.",
   ctaLabel = 'Get Your Free Quote',
   ctaHref = '/contact',
-  trustNote = 'Serving London and surrounding Ontario with over 35 years of experience.',
+  trustNote = 'Over 35 years of experience.',
   className,
 }) {
   return (

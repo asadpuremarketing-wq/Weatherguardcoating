@@ -5,7 +5,6 @@ import ReviewsSection from '../components/home/ReviewsSection';
 import BeforeAfter from '../components/home/BeforeAfter';
 import ServicesSnapshot from '../components/home/ServicesSnapshot';
 import WhyUs from '../components/home/WhyUs';
-import ServiceArea from '../components/home/ServiceArea';
 import CTASection from '../components/common/CTASection';
 import LocalBusinessSchema from '../components/seo/LocalBusinessSchema';
 
@@ -18,21 +17,21 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Painting Contractor London Ontario | Weather Guard Coating</title>
+        <title>Painting Contractor | Weather Guard Coating</title>
         <meta
           name="description"
-          content="London Ontario's trusted painting contractor since 1989. Residential, commercial, farm & roof coating. Fully insured, free estimates."
+          content="Trusted painting contractor since 1989. Residential, commercial, farm & roof coating. Fully insured, free estimates."
         />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
         <link rel="canonical" href={`${BASE_URL}/`} />
-        <meta property="og:title" content="Painting Contractor London Ontario | Weather Guard Coating" />
-        <meta property="og:description" content="Trusted painting contractor in London, Ontario since 1989. Residential, commercial, farm & roof coating." />
+        <meta property="og:title" content="Painting Contractor | Weather Guard Coating" />
+        <meta property="og:description" content="Trusted painting contractor since 1989. Residential, commercial, farm & roof coating." />
         <meta property="og:url" content={`${BASE_URL}/`} />
         <meta property="og:image" content={`${BASE_URL}/images/hero-video-thumbnail.webp`} />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Painting Contractor London Ontario | Weather Guard Coating" />
-        <meta name="twitter:description" content="London Ontario's trusted painting contractor since 1989. Free estimates." />
+        <meta name="twitter:title" content="Painting Contractor | Weather Guard Coating" />
+        <meta name="twitter:description" content="Trusted painting contractor since 1989. Free estimates." />
         <meta name="twitter:image" content={`${BASE_URL}/images/hero-video-thumbnail.webp`} />
       </Helmet>
 
@@ -58,10 +57,7 @@ export default function Home() {
         {/* 6. Why Us */}
         <WhyUs />
 
-        {/* 7. Service Area */}
-        <ServiceArea />
-
-        {/* 8. Final CTA */}
+        {/* 7. Final CTA */}
         <CTASection
           title="Ready to Get Started?"
           subtitle="Get your free, detailed estimate within 24 hours. No pressure, no obligation."

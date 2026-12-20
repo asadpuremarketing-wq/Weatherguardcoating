@@ -23,12 +23,12 @@ export default function Blog() {
         <title>Painting Tips & Advice | Weather Guard Coating Blog</title>
         <meta
           name="description"
-          content="Expert painting tips, cost guides, and local advice for London, Ontario homeowners and businesses."
+          content="Expert painting tips, cost guides, and honest advice for homeowners and businesses."
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={`${BASE_URL}/blog`} />
-        <meta property="og:title" content="Painting Tips & Advice for London, Ontario | Weather Guard Coating Blog" />
-        <meta property="og:description" content="Expert painting tips, cost guides, and local advice for London Ontario homeowners." />
+        <meta property="og:title" content="Painting Tips & Advice | Weather Guard Coating Blog" />
+        <meta property="og:description" content="Expert painting tips, cost guides, and honest advice for homeowners." />
         <meta property="og:url" content={`${BASE_URL}/blog`} />
         <meta property="og:type" content="website" />
       </Helmet>
@@ -48,10 +48,10 @@ export default function Blog() {
               <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Expert Advice</p>
               <h1 id="blog-heading" className="text-4xl md:text-5xl font-extrabold text-white mb-4 leading-tight">
                 Painting Tips & Guides<br className="hidden md:block" />
-                <span className="text-gold"> for London, Ontario</span>
+                <span className="text-gold"> for Your Property</span>
               </h1>
               <p className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
-                35+ years of painting experience, shared as useful, honest advice for homeowners and businesses in London and Southwestern Ontario.
+                35+ years of painting experience, shared as useful, honest advice for homeowners and businesses.
               </p>
             </motion.div>
           </div>

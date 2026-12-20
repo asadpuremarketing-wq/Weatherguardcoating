@@ -16,12 +16,12 @@ export default function Reviews() {
         <title>Customer Reviews | Weather Guard Coating</title>
         <meta
           name="description"
-          content="Read verified Google reviews from Weather Guard Coating clients across London, Ontario."
+          content="Read verified Google reviews from Weather Guard Coating clients."
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={`${BASE_URL}/reviews`} />
-        <meta property="og:title" content="Customer Reviews | Painting Contractor London Ontario" />
-        <meta property="og:description" content="Verified Google reviews for Weather Guard Coating. See what London Ontario homeowners say about us." />
+        <meta property="og:title" content="Customer Reviews | Weather Guard Coating" />
+        <meta property="og:description" content="Verified Google reviews for Weather Guard Coating. See what homeowners say about us." />
         <meta property="og:url" content={`${BASE_URL}/reviews`} />
         <meta property="og:type" content="website" />
       </Helmet>

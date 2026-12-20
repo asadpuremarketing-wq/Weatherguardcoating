@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { CheckCircle, MapPin, Shield, Clock } from 'lucide-react';
+import { CheckCircle, Shield, Clock } from 'lucide-react';
 import HeroVideo from '../common/HeroVideo';
 import LeadForm from '../common/LeadForm';
 
@@ -7,7 +7,6 @@ const trustChips = [
   { icon: Clock,        label: '35+ Years Experience' },
   { icon: Shield,       label: 'Fully Insured' },
   { icon: CheckCircle,  label: 'Free Estimates' },
-  { icon: MapPin,       label: 'London + 160km' },
 ];
 
 const reassuranceItems = [
@@ -60,7 +59,7 @@ export default function HeroSection() {
               variants={itemVariants}
               className="text-gold/90 text-sm font-semibold mb-4 tracking-wide"
             >
-              Trusted Residential, Commercial &amp; Farm Painting in London, Ontario
+              Trusted Residential, Commercial &amp; Farm Painting
             </motion.p>
 
             {/* Trust chips */}

@@ -60,7 +60,7 @@ export default function WhyUs() {
           </h2>
           <div className="section-divider mb-5" />
           <p className="text-gray-500 max-w-lg mx-auto text-sm leading-relaxed">
-            We built Weather Guard Coatings in London, Ontario because we saw homeowners and
+            We built Weather Guard Coatings because we saw homeowners and
             business owners being let down. Here's what we do differently.
           </p>
         </motion.div>

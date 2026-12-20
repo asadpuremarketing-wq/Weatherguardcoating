@@ -134,7 +134,7 @@ export default async function handler(req, res) {
         <tr>
           <td style="background:#1a1a1e;padding:28px 32px;text-align:center;">
             <h1 style="margin:0;color:#C9A84C;font-size:22px;letter-spacing:2px;text-transform:uppercase;">Weather Guard Coatings</h1>
-            <p style="margin:8px 0 0;color:#ccc;font-size:13px;">London, Ontario Trusted Painting Contractor - 35+ Years</p>
+            <p style="margin:8px 0 0;color:#ccc;font-size:13px;">Trusted Painting Contractor - 35+ Years</p>
           </td>
         </tr>
 
@@ -186,7 +186,7 @@ export default async function handler(req, res) {
         <!-- Footer -->
         <tr>
           <td style="background:#f9f9f9;padding:16px 32px;text-align:center;border-top:1px solid #eee;">
-            <p style="margin:0;color:#bbb;font-size:11px;">Weather Guard Coatings - London, Ontario</p>
+            <p style="margin:0;color:#bbb;font-size:11px;">Weather Guard Coatings</p>
           </td>
         </tr>
 

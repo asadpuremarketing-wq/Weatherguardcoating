@@ -19,18 +19,6 @@ export default function ServiceSchema({ service }) {
       name: 'Weather Guard Coating',
       url: 'https://weatherguardcoating.ca',
       telephone: '+18443201928',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: '611 Wonderland Rd N unit 225',
-        addressLocality: 'London',
-        addressRegion: 'ON',
-        postalCode: 'N6H 5N7',
-        addressCountry: 'CA',
-      },
-    },
-    areaServed: {
-      '@type': 'State',
-      name: 'Ontario, Canada',
     },
   };
 

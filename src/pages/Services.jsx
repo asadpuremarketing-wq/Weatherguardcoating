@@ -11,15 +11,15 @@ export default function Services() {
   return (
     <>
       <Helmet>
-        <title>Painting Services London Ontario | Weather Guard Coating</title>
+        <title>Painting Services | Weather Guard Coating</title>
         <meta
           name="description"
-          content="Painting services across London Ontario: residential, commercial, farm & roof coating. 35+ years experience, free estimates."
+          content="Painting services: residential, commercial, farm & roof coating. 35+ years experience, free estimates."
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={`${BASE_URL}/services`} />
-        <meta property="og:title" content="Painting Services London Ontario | Weather Guard Coating" />
-        <meta property="og:description" content="Residential, commercial, farm & roof coating services in London ON. 35+ years. Free estimates." />
+        <meta property="og:title" content="Painting Services | Weather Guard Coating" />
+        <meta property="og:description" content="Residential, commercial, farm & roof coating services. 35+ years. Free estimates." />
         <meta property="og:url" content={`${BASE_URL}/services`} />
         <meta property="og:type" content="website" />
       </Helmet>

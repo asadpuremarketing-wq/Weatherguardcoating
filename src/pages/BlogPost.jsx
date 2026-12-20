@@ -257,7 +257,7 @@ export default function BlogPost() {
                 <div className="mt-10 p-5 bg-gold/5 border border-gold/20 rounded-2xl">
                   <p className="text-sm font-semibold text-charcoal mb-1">About the Author</p>
                   <p className="text-sm text-gray-600">
-                    This article was written by the team at <strong>Weather Guard Coating</strong>, a professional painting contractor based in London, Ontario with 35+ years of experience serving Southwestern Ontario.
+                    This article was written by the team at <strong>Weather Guard Coating</strong>, a professional painting contractor with 35+ years of experience.
                   </p>
                 </div>
               </motion.article>
@@ -271,7 +271,7 @@ export default function BlogPost() {
                     Ready to Get Started?
                   </h3>
                   <p className="text-gray-400 text-sm leading-relaxed mb-5">
-                    Serving London, Ontario and surrounding areas. Free estimates, 3-year warranty, fully insured.
+                    Free estimates, 3-year warranty, fully insured.
                   </p>
                   <Link to="/contact" className="btn-primary w-full text-center block mb-3 text-sm">
                     Get Free Quote

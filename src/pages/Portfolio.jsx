@@ -37,12 +37,12 @@ export default function Portfolio() {
         <title>Painting Portfolio | Weather Guard Coating</title>
         <meta
           name="description"
-          content="Before & after photos of residential, commercial, farm & roof coating projects across London, Ontario."
+          content="Before & after photos of residential, commercial, farm & roof coating projects."
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={`${BASE_URL}/portfolio`} />
-        <meta property="og:title" content="Painting Portfolio | London Ontario Projects | Weather Guard Coating" />
-        <meta property="og:description" content="Real before & after photos of painting projects across London, Ontario and Southwestern Ontario." />
+        <meta property="og:title" content="Painting Portfolio | Before & After Projects | Weather Guard Coating" />
+        <meta property="og:description" content="Real before & after photos of painting projects." />
         <meta property="og:url" content={`${BASE_URL}/portfolio`} />
         <meta property="og:type" content="website" />
       </Helmet>
@@ -62,7 +62,7 @@ export default function Portfolio() {
               <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Our Work</p>
               <h1 className="text-4xl md:text-5xl font-extrabold text-white mb-4">Project Portfolio</h1>
               <p className="text-gray-400 text-lg max-w-xl mx-auto">
-                Real projects. Real transformations. Browse work completed across Southwestern Ontario.
+                Real projects. Real transformations. Browse our completed work.
               </p>
             </motion.div>
           </div>
@@ -131,7 +131,6 @@ export default function Portfolio() {
                         {item.title}
                       </h3>
                       <div className="flex items-center gap-3 text-gray-500 text-xs">
-                        <span className="flex items-center gap-1"><MapPin size={11} />{item.location}</span>
                         <span className="flex items-center gap-1"><Calendar size={11} />{item.year}</span>
                       </div>
                     </div>
@@ -176,7 +175,6 @@ export default function Portfolio() {
                 <div className="p-6">
                   <h3 className="text-xl font-bold text-charcoal mb-2">{modalItem.title}</h3>
                   <div className="flex items-center gap-4 text-gray-500 text-sm mb-3">
-                    <span className="flex items-center gap-1"><MapPin size={13} />{modalItem.location}</span>
                     <span className="flex items-center gap-1"><Calendar size={13} />{modalItem.year}</span>
                   </div>
                   <p className="text-gray-600 text-sm leading-relaxed">{modalItem.description}</p>

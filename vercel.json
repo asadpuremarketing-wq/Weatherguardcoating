@@ -1,4 +1,10 @@
 {
+  "redirects": [
+    { "source": "/blog/house-painting-cost-london-ontario", "destination": "/blog/house-painting-cost-guide", "permanent": true },
+    { "source": "/blog/commercial-painting-london-ontario", "destination": "/blog/commercial-painting-guide", "permanent": true },
+    { "source": "/blog/flat-roof-coating-vs-replacement-london-on", "destination": "/blog/flat-roof-coating-vs-replacement", "permanent": true },
+    { "source": "/blog/how-to-choose-painting-contractor-london-ontario", "destination": "/blog/how-to-choose-painting-contractor", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ],

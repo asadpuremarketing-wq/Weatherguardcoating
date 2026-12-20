@@ -20,7 +20,7 @@ export default function ReviewsSection() {
             Trusted by Homeowners &amp; Businesses<br className="hidden md:block" /> Across Ontario
           </h2>
           <p className="text-gray-400 text-[0.9375rem] max-w-lg mx-auto leading-relaxed">
-            Real homeowners, businesses, and property owners across London and surrounding Ontario sharing their experience.
+            Real homeowners, businesses, and property owners sharing their experience.
           </p>
 
           {/* ── Google reviews link card ── */}

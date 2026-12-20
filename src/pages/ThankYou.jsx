@@ -118,7 +118,7 @@ export default function ThankYou() {
                 <p className="text-white font-semibold text-base text-center mb-2">
                   "Best painting contractor we've ever used. Punctual, professional, and the results were incredible."
                 </p>
-                <p className="text-gray-400 text-sm text-center">Mark H., London, ON</p>
+                <p className="text-gray-400 text-sm text-center">Mark H.</p>
               </div>
 
               {/* ── Explore links ── */}

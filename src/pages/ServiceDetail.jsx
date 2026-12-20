@@ -61,14 +61,14 @@ export default function ServiceDetail() {
   return (
     <>
       <Helmet>
-        <title>{service.title} London ON | Weather Guard Coating</title>
+        <title>{service.title} | Weather Guard Coating</title>
         <meta
           name="description"
-          content={`${service.shortDesc} Serving London, ON. Free estimates, fully insured.`}
+          content={`${service.shortDesc} Free estimates, fully insured.`}
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={`${BASE_URL}/services/${service.slug}`} />
-        <meta property="og:title" content={`${service.title} London ON | Weather Guard Coating`} />
+        <meta property="og:title" content={`${service.title} | Weather Guard Coating`} />
         <meta property="og:description" content={service.shortDesc} />
         <meta property="og:url" content={`${BASE_URL}/services/${service.slug}`} />
         <meta property="og:image" content={`${BASE_URL}${service.image}`} />
@@ -127,7 +127,7 @@ export default function ServiceDetail() {
 
                 {/* Trust chips */}
                 <div className="flex flex-wrap gap-2">
-                  {['Free Estimate', 'Fully Insured', '35+ Years Exp', 'London ON'].map((chip) => (
+                  {['Free Estimate', 'Fully Insured', '35+ Years Exp'].map((chip) => (
                     <span key={chip} className="trust-chip text-xs">{chip}</span>
                   ))}
                 </div>

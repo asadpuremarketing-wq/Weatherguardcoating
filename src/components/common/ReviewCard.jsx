@@ -6,7 +6,7 @@ import { cn } from '../../lib/utils';
  * Premium review card — Google-style with hover lift.
  */
 export default function ReviewCard({ review, className }) {
-  const { name, location, rating, date, text, service, avatar, source } = review;
+  const { name, rating, date, text, service, avatar, source } = review;
 
   return (
     <motion.div
@@ -27,7 +27,6 @@ export default function ReviewCard({ review, className }) {
           </div>
           <div>
             <p className="font-bold text-charcoal text-sm leading-tight">{name}</p>
-            <p className="text-gray-500 text-xs mt-0.5 font-medium">{location}</p>
           </div>
         </div>
         {/* Source badge */}
