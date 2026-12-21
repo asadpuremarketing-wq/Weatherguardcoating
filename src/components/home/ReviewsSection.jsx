@@ -17,7 +17,7 @@ export default function ReviewsSection() {
         <div className="text-center mb-14">
           <p className="section-label mb-3">What Clients Say</p>
           <h2 id="reviews-heading" className="section-title mb-3">
-            Trusted by Homeowners &amp; Businesses<br className="hidden md:block" /> Across Ontario
+            Trusted by Homeowners &amp; Businesses<br className="hidden md:block" /> Across Canada
           </h2>
           <p className="text-gray-400 text-[0.9375rem] max-w-lg mx-auto leading-relaxed">
             Real homeowners, businesses, and property owners sharing their experience.
